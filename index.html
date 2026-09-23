@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutfak — Gizlilik Uygulamaları</title>
+<style>
+  :root {
+    --bg: #F7F5F2;
+    --card: #FFFFFF;
+    --ink: #14201B;
+    --ink2: #55645C;
+    --line: #E4E0D8;
+    --green: #3E8659;
+    --green-dark: #1F4A33;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1613;
+      --card: #16211C;
+      --ink: #F2F5F3;
+      --ink2: #A7B3AC;
+      --line: #26332C;
+      --green: #58B37E;
+      --green-dark: #8FE3B0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 20px 96px;
+  }
+  .eyebrow {
+    color: var(--green-dark);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 6px;
+  }
+  .meta {
+    color: var(--ink2);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    color: var(--ink);
+  }
+  p, li {
+    color: var(--ink2);
+    font-size: 16px;
+  }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--ink); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 8px;
+  }
+  a { color: var(--green); }
+  .contact {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  code {
+    background: var(--line);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">OnurAI</div>
+  <h1>Mutfak — Gizlilik Uygulamaları</h1>
+  <div class="meta">Son güncelleme: 2026-09-23</div>
+
+  <div class="card">
+    <p style="margin:0">Bu sayfa, Mutfak uygulamasının kullanıcı verilerini nasıl işlediğini anlatır. Aşağıdaki her madde uygulamanın gerçek kodundan doğrulanmıştır.</p>
+  </div>
+
+  <h2>1. Hesap ve oturum</h2>
+  <p><strong>Mutfak'ta kullanıcı girişi zorunlu değildir</strong> ve neredeyse tüm kurulumlar hiç oturum açmadan, anonim olarak kullanılır. Uygulamayı ilk açtığınızda cihazınıza özel, isim, e-posta veya şifre gerektirmeyen bir kimlik oluşturulur. Bu kimlik yalnızca dolabınızı ve sohbet geçmişinizi cihazınıza/kuruluma bağlamak için kullanılır — gerçek bir kişiyle ilişkilendirilmez.</p>
+  <p>İsteğe bağlı bir e-posta ile giriş sistemi altyapıda mevcuttur ancak bu sürümde herhangi bir ekranda gösterilmiyor ve aktif değildir.</p>
+
+  <h2>2. Sunucuya gönderilen veriler</h2>
+  <p>Dolabınızdaki malzemeler ve Şef'e sorduğunuz sorular, size öneri sunabilmemiz için OnurAI sunucularına gönderilir ve orada saklanır.</p>
+  <p>Tarif önerileri, alerjen kontrolü, ikame malzeme önerileri ve porsiyon hesaplamaları tamamen sabit kurallara dayalı sunucu mantığıyla yapılır. Uygulama hiçbir fotoğraf, kamera görüntüsü veya konum verisi toplamaz ya da kullanmaz.</p>
+  <p>Şef'in size verdiği cevap metni bir yapay zekâ dil modeli tarafından yazılır; ancak hangi tarifin size uygun olduğu kararı bu modelden bağımsız, sabit bir mantıkla verilir — model yalnızca cevabın metnini oluşturur.</p>
+
+  <h2>3. Yalnızca cihazınızda saklanan veriler</h2>
+  <p>Aşağıdakiler hiçbir zaman bir sunucuya gönderilmez, yalnızca cihazınızda saklanır:</p>
+  <ul>
+    <li>Favori tarifleriniz</li>
+    <li>Alışveriş listeniz</li>
+    <li>Profil ekranında girdiğiniz (isteğe bağlı) takma ad</li>
+  </ul>
+
+  <h2>4. Neler yapmıyoruz</h2>
+  <ul>
+    <li>Analytics veya kullanıcı takip SDK'sı kullanmıyoruz</li>
+    <li>Çökme (crash) raporlama SDK'sı kullanmıyoruz</li>
+    <li>Reklam SDK'sı kullanmıyoruz</li>
+    <li>Kamera, fotoğraf galerisi, mikrofon, kişiler veya konum erişimi istemiyoruz</li>
+    <li>Push bildirim göndermiyoruz</li>
+  </ul>
+  <p>Uygulamada bir abonelik/satın alma altyapısı hazırlanmaktadır, ancak şu an için gerçek bir ürün veya fiyatlandırma aktif değildir; satın alma ekranı bunu kullanıcıya dürüstçe "şu anda kullanılamıyor" olarak gösterir. Gerçek satın alma aktif edildiğinde bu sayfa güncellenecektir.</p>
+
+  <h2>5. Verilerinizi silme</h2>
+  <p>Uygulama içinden <strong>"Hesabımı Sil"</strong> seçeneğiyle dolabınız ve sohbet geçmişiniz sunucudan kalıcı olarak silinir. Bu işlem, ayrı bir giriş kimliğiniz varsa onu silmez — bu ayrı bir adımdır. Yalnızca cihazınızda tuttuğumuz veriler (favoriler, alışveriş listesi, takma ad) zaten hiçbir sunucuya gönderilmez ve uygulamayı kaldırdığınızda cihazınızdan silinir.</p>
+
+  <div class="contact">
+    <h2 style="margin-top:0">İletişim</h2>
+    <p>Bu politika veya verileriniz hakkında sorularınız için: <a href="mailto:onurfatihgunes@gmail.com">onurfatihgunes@gmail.com</a></p>
+  </div>
+</div>
+</body>
+</html>
